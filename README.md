@@ -2,6 +2,17 @@
 
 A modern React application starter template built with cutting-edge web technologies. This project provides a solid foundation for building beautiful, performant web applications with the latest development practices.
 
+## 🎯 Quick Start
+
+This is a GitHub template repository. To use this template:
+
+1. Click the **"Use this template"** button above
+2. Create a new repository from this template
+3. Clone your new repository
+4. Follow the installation steps below
+
+---
+
 ## 🚀 Features
 
 - **React 19** - Latest React with React Compiler for enhanced performance
@@ -39,11 +50,20 @@ A modern React application starter template built with cutting-edge web technolo
 
 ### Installation
 
-### 1. Clone the repository
+### 1. Use this template
+
+#### Option A: Use GitHub's "Use this template" button
+
+1. Click the green "Use this template" button at the top of this repository
+2. Choose "Create a new repository"
+3. Name your new repository
+4. Clone your new repository
+
+#### Option B: Clone directly
 
 ```bash
 git clone <your-repo-url>
-cd form
+cd your-project-name
 ```
 
 ### 2. Install dependencies
@@ -56,7 +76,15 @@ pnpm install
 bun install
 ```
 
-### 3. Start the development server
+### 3. Update project details
+
+Update the following files with your project information:
+
+- `package.json` - Change the name, description, and repository URL
+- `README.md` - Update the project title and description
+- `src/App.tsx` - Change the app title from "App Starter" to your project name
+
+### 4. Start the development server
 
 ```bash
 npm run dev
@@ -66,7 +94,7 @@ pnpm dev
 bun dev
 ```
 
-### 4. Open your browser and navigate to `http://localhost:5173`
+### 5. Open your browser and navigate to `http://localhost:5173`
 
 ## 📝 Available Scripts
 
